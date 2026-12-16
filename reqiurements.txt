@@ -1,7 +1,8 @@
+
+streamlit
 pandas
 numpy
 matplotlib
-seaborn 0.13.2
-scikit-learn 1.9.1
- streamlit 1.67.0
- joblib 1.6.0
+seaborn
+scikit-learn
+joblib
